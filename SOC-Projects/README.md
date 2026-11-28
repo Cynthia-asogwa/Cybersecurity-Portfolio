@@ -12,6 +12,6 @@ Each project documents the tools used, the activities performed, findings and re
 3. **Log Analysis & Threat Detection** — Security log investigation
 4. **Hands-on Cybersecurity Labs** — Practical security exercises
 5. **AWS Cloud Security Monitoring & Incident Response** — AWS security services
-6. **Incident Investigation & Threat Analysis** — UBI Stage 0 Capstone
+6. **Incident Investigation & Threat Analysis** 
 
 More detailed project documentation and supporting evidence will be added under each project.
