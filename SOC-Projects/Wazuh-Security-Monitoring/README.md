@@ -18,7 +18,6 @@ The practical exercises focused on understanding how security events are collect
 
 - Wazuh SIEM
 - Virtual lab environment
-- Linux and Windows environments
 
 ## Activities Performed
 
