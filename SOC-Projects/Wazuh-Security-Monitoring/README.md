@@ -61,4 +61,22 @@ It also provided hands-on exposure to identifying and analysing authentication-r
 
 ## Evidence
 
-Screenshots and supporting technical evidence will be included in this section.
+### 1. Wazuh Dashboard Access
+
+![Wazuh Dashboard Access](Evidence/WAZUH%20ACCESS%20DASHBOARD.png)
+
+### 2. Security Events Monitoring
+
+![Wazuh Security Events](Evidence/wazuh-security-events.png)
+
+### 3. Rule ID 5503 - Failed Authentication Investigation (Part 1)
+
+![Wazuh Rule 5503 Investigation 1](Evidence/wazuh-rule-5503-investigation%201.png)
+
+### 4. Rule ID 5503 - Failed Authentication Investigation (Part 2)
+
+![Wazuh Rule 5503 Investigation 2](Evidence/wazuh-rule-5503-investigation%202.png)
+
+### 5. Rule ID 5503 - Failed Authentication Investigation (Part 3)
+
+![Wazuh Rule 5503 Investigation 3](Evidence/wazuh-rule-5503-investigation%203.png)
