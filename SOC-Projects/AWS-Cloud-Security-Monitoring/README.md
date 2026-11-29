@@ -123,45 +123,43 @@ CloudTrail → EventBridge Rule → AWS Lambda → IAM Permission Revocation →
 
 ## Evidence
 
-The following screenshots document the configuration, detection, alerting, investigation, and automated response activities completed during the project.
-
-## Evidence
-
 ### 1. AWS CloudTrail Configuration
-![AWS CloudTrail Configuration](./Evidence/aws-cloudtrail-configuration.png)
+<img src="Evidence/aws-cloudtrail-configuration.png" width="800">
 
 ### 2. Secrets Manager Honeytoken
-![Secrets Manager Honeytoken](./Evidence/aws-secrets-manager-honeytoken.png)
+<img src="Evidence/aws-secrets-manager-honeytoken.png" width="800">
 
 ### 3. CloudWatch Metric Filter
-![CloudWatch Metric Filter](./Evidence/cloudwatch-metric-filter.png)
+<img src="Evidence/cloudwatch-metric-filter.png" width="800">
 
 ### 4. CloudWatch Alarm Configuration
-![CloudWatch Alarm Configuration](./Evidence/cloudwatch-alarm-configuration.png)
+<img src="Evidence/cloudwatch-alarm-configuration.png" width="800">
 
 ### 5. CloudWatch Alarm and SNS Notification
-![CloudWatch Alarm SNS Notification](./Evidence/cloudwatch-alarm-sns-notification.png)
+<img src="Evidence/cloudwatch-alarm-sns-notification.png" width="800">
 
 ### 6. CloudWatch Alarm Email Notification – Part 1
-![CloudWatch Alarm Email Notification 1](./Evidence/cloudwatch-alarm-email-notification-1.png)
+<img src="Evidence/cloudwatch-alarm-email-notification-1.png" width="800">
 
 ### 7. CloudWatch Alarm Email Notification – Part 2
-![CloudWatch Alarm Email Notification 2](./Evidence/cloudwatch-alarm-email-notification-2.png)
+<img src="Evidence/cloudwatch-alarm-email-notification-2.png" width="800">
 
 ### 8. EventBridge Rule and Targets
-![EventBridge Rule and Targets](./Evidence/eventbridge-rule-targets.png)
+<img src="Evidence/eventbridge-rule-targets.png" width="800">
 
 ### 9. Lambda Automated Response
-![Lambda Automated Response](./Evidence/lambda-automated-response.png)
+<img src="Evidence/lambda-automated-response.png" width="800">
 
 ### 10. CloudTrail Secret Access Event
-![CloudTrail Secret Access Event](./Evidence/cloudtrail-secret-access-event.png)
+<img src="Evidence/cloudtrail-secret-access-event.png" width="800">
 
 ### 11. IAM Permission Revocation
-![IAM Permission Revocation](./Evidence/iam-permission-revocation.png)
+<img src="Evidence/iam-permission-revocation.png" width="800">
 
 ### 12. Access Denied Response
-![Access Denied Response](./Evidence/access-denied-response.png)
+<img src="Evidence/access-denied-response.png" width="800">
+
+
 
 - Implemented AWS-native security monitoring and logging.
 - Configured CloudTrail, CloudWatch, and EventBridge for security event detection.
