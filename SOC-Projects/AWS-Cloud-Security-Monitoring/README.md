@@ -124,40 +124,52 @@ CloudTrail → EventBridge Rule → AWS Lambda → IAM Permission Revocation →
 ## Evidence
 
 ### 1. AWS CloudTrail Configuration
-<img src="Evidence/aws-cloudtrail-configuration.png" width="800">
+
+![AWS CloudTrail Configuration](Evidence/aws-cloudtrail-configuration.png)
 
 ### 2. Secrets Manager Honeytoken
-<img src="Evidence/aws-secrets-manager-honeytoken.png" width="800">
+
+![Secrets Manager Honeytoken](Evidence/aws-secrets-manager-honeytoken.png)
 
 ### 3. CloudWatch Metric Filter
-<img src="Evidence/cloudwatch-metric-filter.png" width="800">
+
+![CloudWatch Metric Filter](Evidence/cloudwatch-metric-filter.png)
 
 ### 4. CloudWatch Alarm Configuration
-<img src="Evidence/cloudwatch-alarm-configuration.png" width="800">
+
+![CloudWatch Alarm Configuration](Evidence/cloudwatch-alarm-configuration.png)
 
 ### 5. CloudWatch Alarm and SNS Notification
-<img src="Evidence/cloudwatch-alarm-sns-notification.png" width="800">
 
-### 6. CloudWatch Alarm Email Notification – Part 1
-<img src="Evidence/cloudwatch-alarm-email-notification-1.png" width="800">
+![CloudWatch Alarm SNS Notification](Evidence/cloudwatch-alarm-sns-notification.png)
 
-### 7. CloudWatch Alarm Email Notification – Part 2
-<img src="Evidence/cloudwatch-alarm-email-notification-2.png" width="800">
+### 6. CloudWatch Alarm Email Notification - Part 1
+
+![CloudWatch Alarm Email Notification 1](Evidence/cloudwatch-alarm-email-notification-1.png)
+
+### 7. CloudWatch Alarm Email Notification - Part 2
+
+![CloudWatch Alarm Email Notification 2](Evidence/cloudwatch-alarm-email-notification-2.png)
 
 ### 8. EventBridge Rule and Targets
-<img src="Evidence/eventbridge-rule-targets.png" width="800">
+
+![EventBridge Rule and Targets](Evidence/eventbridge-rule-targets.png)
 
 ### 9. Lambda Automated Response
-<img src="Evidence/lambda-automated-response.png" width="800">
+
+![Lambda Automated Response](Evidence/lambda-automated-response.png)
 
 ### 10. CloudTrail Secret Access Event
-<img src="Evidence/cloudtrail-secret-access-event.png" width="800">
+
+![CloudTrail Secret Access Event](Evidence/cloudtrail-secret-access-event.png)
 
 ### 11. IAM Permission Revocation
-<img src="Evidence/iam-permission-revocation.png" width="800">
+
+![IAM Permission Revocation](Evidence/iam-permission-revocation.png)
 
 ### 12. Access Denied Response
-<img src="Evidence/access-denied-response.png" width="800">
+
+![Access Denied Response](Evidence/access-denied-response.png)
 
 
 
