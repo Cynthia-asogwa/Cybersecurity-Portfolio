@@ -75,7 +75,6 @@ My GRC portfolio showcases my practical work in information security risk manage
 
 [Explore My GRC Projects](GRC-Projects/README.md)
 
-Thank you for visiting my portfolio.
 Current Learning & Development
 
 I am continuously developing my knowledge and practical skills in:
@@ -91,3 +90,5 @@ Career Objective
 My goal is to build a career in Security Operations and GRC, gaining practical experience in monitoring security environments, investigating suspicious activities, identifying potential threats, supporting incident response and gain practical experience in GRC.
 
 I am interested in opportunities where I can continue developing my technical skills, learn from experienced security professionals and contribute to protecting organisational systems and information.
+
+Thank you for visiting my portfolio.
