@@ -160,7 +160,7 @@ CloudTrail → EventBridge Rule → AWS Lambda → IAM Permission Revocation →
 ![Access Denied Response](Evidence/access-denied-response.png.png)
 
 
-
+## Key Learning Outcomes
 - Implemented AWS-native security monitoring and logging.
 - Configured CloudTrail, CloudWatch, and EventBridge for security event detection.
 - Used SNS for automated security notifications.
