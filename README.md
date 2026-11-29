@@ -66,11 +66,6 @@ Tools: AWS CloudTrail, CloudWatch, EventBridge, SNS, Lambda, IAM, Secrets Manage
 - Analysed SOC tickets and reviewed account activity to identify relevant findings.
 - Documented investigation outcomes and developed executive-level incident response recommendations.
 
-## Governance, Risk and Compliance (GRC)
-
-My GRC portfolio showcases my practical work in information security risk management, ISO/IEC 27001 internal audit, vendor security due diligence, policy engineering, compliance documentation, evidence validation and incident governance.
-
-[Explore My GRC Projects](GRC-Projects/README.md)
 
 ---
 Current Learning & Development
@@ -88,5 +83,11 @@ Career Objective
 My goal is to build a career in Security Operations and GRC, gaining practical experience in monitoring security environments, investigating suspicious activities, identifying potential threats, supporting incident response and gain practical experience in GRC.
 
 I am interested in opportunities where I can continue developing my technical skills, learn from experienced security professionals and contribute to protecting organisational systems and information.
+
+## Governance, Risk and Compliance (GRC)
+
+My GRC portfolio showcases my practical work in information security risk management, ISO/IEC 27001 internal audit, vendor security due diligence, policy engineering, compliance documentation, evidence validation and incident governance.
+
+[Explore My GRC Projects](GRC-Projects/README.md)
 
 Thank you for visiting my portfolio.
