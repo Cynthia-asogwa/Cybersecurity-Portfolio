@@ -125,55 +125,7 @@ CloudTrail → EventBridge Rule → AWS Lambda → IAM Permission Revocation →
 
 The following screenshots document the configuration, detection, alerting, investigation, and automated response activities completed during the project.
 
-### 1. AWS CloudTrail Configuration
 
-![AWS CloudTrail Configuration](Evidence/aws-cloudtrail-configuration.png)
-
-### 2. Secrets Manager Honeytoken
-
-![Secrets Manager Honeytoken](Evidence/aws-secrets-manager-honeytoken.png)
-
-### 3. CloudWatch Metric Filter
-
-![CloudWatch Metric Filter](Evidence/cloudwatch-metric-filter.png)
-
-### 4. CloudWatch Alarm Configuration
-
-![CloudWatch Alarm Configuration](Evidence/cloudwatch-alarm-configuration.png)
-
-### 5. CloudWatch Alarm and SNS Notification
-
-![CloudWatch Alarm SNS Notification](Evidence/cloudwatch-alarm-sns-notification.png)
-
-### 6. CloudWatch Alarm Email Notification – Part 1
-
-![CloudWatch Alarm Email Notification 1](Evidence/cloudwatch-alarm-email-notification-1.png)
-
-### 7. CloudWatch Alarm Email Notification – Part 2
-
-![CloudWatch Alarm Email Notification 2](Evidence/cloudwatch-alarm-email-notification-2.png)
-
-### 8. EventBridge Rule and Targets
-
-![EventBridge Rule and Targets](Evidence/eventbridge-rule-targets.png)
-
-### 9. Lambda Automated Response
-
-![Lambda Automated Response](Evidence/lambda-automated-response.png)
-
-### 10. CloudTrail Secret Access Event
-
-![CloudTrail Secret Access Event](Evidence/cloudtrail-secret-access-event.png)
-
-### 11. IAM Permission Revocation
-
-![IAM Permission Revocation](Evidence/iam-permission-revocation.png)
-
-### 12. Access Denied Response
-
-![Access Denied Response](Evidence/access-denied-response.png)
-
-## Key Learning Outcomes
 
 - Implemented AWS-native security monitoring and logging.
 - Configured CloudTrail, CloudWatch, and EventBridge for security event detection.
