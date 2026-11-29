@@ -60,12 +60,19 @@ Tools: AWS CloudTrail, CloudWatch, EventBridge, SNS, Lambda, IAM, Secrets Manage
 - Configured monitoring and alerting for suspicious activities, including unauthorised secret access.
 - Investigated CloudTrail logs to analyse user activity, access events and security incidents.
 
-6. Incident Investigation & Threat Analysis — UBI Stage 0 Capstone
+6. Incident Investigation & Threat Analysis
 
 - Investigated suspicious login activities and correlated security events.
 - Analysed SOC tickets and reviewed account activity to identify relevant findings.
 - Documented investigation outcomes and developed executive-level incident response recommendations.
 
+## Governance, Risk and Compliance (GRC)
+
+My GRC portfolio showcases my practical work in information security risk management, ISO/IEC 27001 internal audit, vendor security due diligence, policy engineering, compliance documentation, evidence validation and incident governance.
+
+[Explore My GRC Projects](GRC-Projects/README.md)
+
+---
 Current Learning & Development
 
 I am continuously developing my knowledge and practical skills in:
@@ -78,7 +85,7 @@ I am continuously developing my knowledge and practical skills in:
 
 Career Objective
 
-My goal is to build a career in Security Operations, gaining practical experience in monitoring security environments, investigating suspicious activities, identifying potential threats and supporting incident response.
+My goal is to build a career in Security Operations and GRC, gaining practical experience in monitoring security environments, investigating suspicious activities, identifying potential threats, supporting incident response and gain practical experience in GRC.
 
 I am interested in opportunities where I can continue developing my technical skills, learn from experienced security professionals and contribute to protecting organisational systems and information.
 
