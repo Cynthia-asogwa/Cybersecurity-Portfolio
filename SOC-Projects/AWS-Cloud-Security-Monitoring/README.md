@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project involved designing and implementing an AWS cloud security monitoring and automated incident response solution to detect sensitive data access, notify security personnel, and automatically restrict unauthorised access.
+I worked on this project and it involved designing and implementing an AWS cloud security monitoring and automated incident response solution to detect sensitive data access, notify security personnel, and automatically restrict unauthorised access.
 
 The solution used AWS native security services to monitor API activity, identify access to sensitive resources, generate alerts, and trigger an automated response to contain potential security incidents.
 
@@ -33,7 +33,7 @@ The solution used AWS native security services to monitor API activity, identify
 
 ### 1. Infrastructure Setup and Logging
 
-Configured a multi-region AWS CloudTrail trail named `SecurityMonitoringTrail` to monitor API activities across AWS regions.
+I configured a multi-region AWS CloudTrail trail named `SecurityMonitoringTrail` to monitor API activities across AWS regions.
 
 Integrated CloudTrail with Amazon CloudWatch Logs using the log group `CloudTrail-Logs` and the associated IAM role.
 
@@ -43,7 +43,7 @@ Enabled server access logging on an Amazon S3 bucket as part of the logging conf
 
 ### 2. Detection Flow 1: CloudWatch Metric Filter and Alarm
 
-Created a CloudWatch metric filter to identify `GetSecretValue` API activity targeting the `Production_Database_Credentials` secret.
+I Created a CloudWatch metric filter to identify `GetSecretValue` API activity targeting the `Production_Database_Credentials` secret.
 
 Configured a CloudWatch alarm to trigger when the monitored activity occurred at least once within the configured one-minute evaluation period.
 
@@ -53,7 +53,7 @@ Accessed the secret through the AWS CLI to test the detection mechanism and conf
 
 ### 3. Detection Flow 2: EventBridge and SNS Alerts
 
-Configured an Amazon EventBridge rule to detect sensitive data access events recorded in CloudTrail.
+I Configured an Amazon EventBridge rule to detect sensitive data access events recorded in CloudTrail.
 
 Created a separate SNS topic named `EventBridgeAlertsTopic` for EventBridge notifications.
 
@@ -86,7 +86,7 @@ The CloudTrail records provided visibility into the sensitive data access activi
 
 The monitored API event was `GetSecretValue`, originating from `secretsmanager.amazonaws.com`.
 
-The investigation also demonstrated a difference between the two detection mechanisms:
+My investigation also demonstrated a difference between the two detection mechanisms:
 
 - EventBridge provided faster notification because it directly evaluated the CloudTrail event.
 - CloudWatch detection relied on log ingestion and metric evaluation before the alarm was triggered.
@@ -94,7 +94,7 @@ The investigation also demonstrated a difference between the two detection mecha
 
 ### 6. Security Monitoring and Compliance Relevance
 
-The implementation demonstrated security monitoring and incident response practices relevant to the NIST continuous monitoring approach.
+The implementation i used demonstrated security monitoring and incident response practices relevant to the NIST continuous monitoring approach.
 
 The solution supported:
 
