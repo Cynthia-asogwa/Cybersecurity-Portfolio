@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project involved practical web application security testing using the Damn Vulnerable Web Application (DVWA) in a controlled laboratory environment. The exercises focused on identifying and exploiting common web application vulnerabilities to understand how inadequate input validation, output handling, and request verification can expose applications to security risks.
+This project involved practical web application security testing using the Damn Vulnerable Web Application (DVWA) in a controlled laboratory environment. I focused on identifying and exploiting common web application vulnerabilities to understand how inadequate input validation, output handling, and request verification can expose applications to security risks.
 
-The exercises were conducted using Kali Linux within VMware Workstation, with DVWA hosted on an Apache web server and MariaDB database.
+I conducted this using Kali Linux within VMware Workstation, with DVWA hosted on an Apache web server and MariaDB database.
 
 ## Lab Environment and Tools
 
@@ -48,7 +48,7 @@ Successful login confirmed that the password change had taken effect and demonst
 
 ## Security Observations
 
-The exercises demonstrated several weaknesses that can affect web applications:
+It demonstrated several weaknesses that can affect web applications:
 
 - Insufficient input validation can expose applications to SQL injection.
 - Failure to properly encode untrusted output can allow malicious JavaScript to execute in a user's browser.
@@ -64,9 +64,23 @@ The exercises demonstrated several weaknesses that can affect web applications:
 - Apply appropriate authentication and session-management controls.
 - Conduct regular web application security testing.
 
+## Evidence
 
+### 1. SQL Injection Demonstration
 
+![SQL Injection Demonstration](Evidence/sqli-exploitation.png)
 
+### 2. Cross-Site Scripting Demonstration
+
+![Cross-Site Scripting Demonstration](Evidence/xss-exploitation.png)
+
+### 3. CSRF Password Change
+
+![CSRF Password Change](Evidence/csrf-password-change.png)
+
+### 4. CSRF Password Change Verification
+
+![CSRF Password Verification](Evidence/csrf-password-verification.png)
 
 ## Project Outcome
 
